@@ -1,0 +1,7 @@
+import React from 'react';
+import { Btn } from './kit.jsx';
+/** Wordmark: heavy letters cut by a signal stripe, sitting on a star. */
+export const Logo = () => <svg viewBox="0 0 520 230" className="logo" role="img" aria-label="Steelgarrison"><defs><linearGradient id="lg" x2="0" y2="1"><stop stopColor="#fff" /><stop offset=".52" stopColor="#ffe9a8" /><stop offset=".53" stopColor="#ffc02e" /><stop offset="1" stopColor="#f08c1a" /></linearGradient><linearGradient id="ls" x2="0" y2="1"><stop stopColor="#ff7a5c" /><stop offset="1" stopColor="#c8301c" /></linearGradient></defs>
+  <path d="M260 4l28 62 68-10-42 54 42 54-68-10-28 62-28-62-68 10 42-54-42-54 68 10z" fill="url(#ls)" stroke="#0f2f3b" strokeWidth="9" strokeLinejoin="round" /><path d="M260 24l20 50 52-8-32 44H260z" fill="#fff" opacity=".2" />
+  <g transform="skewX(-7) translate(16 0)" fontFamily="'Archivo Black','Arial Black',sans-serif" fontSize="60" textAnchor="middle"><text x="260" y="153" textLength="500" lengthAdjust="spacingAndGlyphs" fill="#0f2f3b" stroke="#0f2f3b" strokeWidth="26" strokeLinejoin="round">STEELGARRISON</text><text x="260" y="145" textLength="500" lengthAdjust="spacingAndGlyphs" fill="url(#lg)" stroke="#0f2f3b" strokeWidth="5" paintOrder="stroke">STEELGARRISON</text></g></svg>;
+export const Title = ({ onEnter, again }) => <div className="title"><Logo /><p>Build the base. Merge the army. Free the coast.</p><Btn tone="gold" size="xl" onClick={onEnter}>{again ? 'Continue' : 'Enter the base'}</Btn></div>;
